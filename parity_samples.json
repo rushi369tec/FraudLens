@@ -1,0 +1,56 @@
+[
+  {
+    "test_id": "PARITY_01",
+    "transaction": {
+      "trans_date_trans_time": "2019-06-19T12:32:12.000",
+      "amt": 20.35,
+      "category": "personal_care",
+      "gender": "F",
+      "state": "WA",
+      "lat": 48.34,
+      "long": -122.3456,
+      "city_pop": 85,
+      "dob": "1984-09-01",
+      "merch_lat": 48.722706,
+      "merch_long": -121.902055
+    },
+    "notebook_score": 0.05000380426645279,
+    "notebook_prediction": 0
+  },
+  {
+    "test_id": "PARITY_02",
+    "transaction": {
+      "trans_date_trans_time": "2019-07-13T05:41:56.000",
+      "amt": 4.63,
+      "category": "misc_pos",
+      "gender": "F",
+      "state": "CA",
+      "lat": 33.6773,
+      "long": -118.0051,
+      "city_pop": 190249,
+      "dob": "1976-09-17",
+      "merch_lat": 33.805095,
+      "merch_long": -117.87805
+    },
+    "notebook_score": 0.4999568462371826,
+    "notebook_prediction": 0
+  },
+  {
+    "test_id": "PARITY_03",
+    "transaction": {
+      "trans_date_trans_time": "2019-06-23T23:19:41.000",
+      "amt": 625.52,
+      "category": "shopping_pos",
+      "gender": "F",
+      "state": "IL",
+      "lat": 41.1573,
+      "long": -88.0619,
+      "city_pop": 1617,
+      "dob": "1990-04-25",
+      "merch_lat": 41.054344,
+      "merch_long": -87.815508
+    },
+    "notebook_score": 0.99001544713974,
+    "notebook_prediction": 1
+  }
+]
